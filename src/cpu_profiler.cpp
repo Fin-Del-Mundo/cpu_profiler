@@ -250,7 +250,7 @@ public:
     void trace_code_level(int core_id, int duration) {
         std::cout << "--> 正在生成核心 " << core_id << " 的代码热点报告..." << std::flush;
         std::stringstream cmd;
-        cmd << "perf record -C " << core_id << " -g -- sleep " << duration << " >/dev/null 2>&1";
+        cmd << "perf record -e cpu-clock -C " << core_id << " -g -- sleep " << duration << " >/dev/null 2>&1";
         system(cmd.str().c_str());
         
         // 导出带有 Overhead 百分比的函数开销汇总表

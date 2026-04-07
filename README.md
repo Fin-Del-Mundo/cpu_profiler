@@ -43,6 +43,7 @@
 | `cpu_usage.png` | CPU 使用率随时间变化的趋势图 | PNG 图片 |
 | `threads_analysis.txt` | 每个核心上的线程占用分析 | 文本 |
 | `perf_report_core_N.txt` | 第 N 个核心的代码级热点报告 | 文本 |
+| `perf_summary_core_N.txt` | 第 N 个核心的代码级热点汇总报告 | 文本 |
 
 ## 🚀 快速开始
 
