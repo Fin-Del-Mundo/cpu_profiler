@@ -1,0 +1,3 @@
+/home/ubuntu/Documents/my_test/cpu_profiler/build/CMakeFiles/cpu_profiler.dir
+/home/ubuntu/Documents/my_test/cpu_profiler/build/CMakeFiles/edit_cache.dir
+/home/ubuntu/Documents/my_test/cpu_profiler/build/CMakeFiles/rebuild_cache.dir
